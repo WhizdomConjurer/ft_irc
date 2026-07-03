@@ -6,12 +6,11 @@
 /*   By: reriebsc <reriebsc@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/21 13:50:22 by reriebsc          #+#    #+#             */
-/*   Updated: 2025/12/10 15:09:19 by reriebsc         ###   ########.fr       */
+/*   Updated: 2026/07/03 11:36:11 by reriebsc         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "includes/bot.hpp"
-// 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
 // ────────────────────────────────────────────────
 // Konstruktoren / Zuweisung
 // ────────────────────────────────────────────────
